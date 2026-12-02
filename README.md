@@ -1,6 +1,6 @@
 # 🔄 detent - Turn Your Apps Into a Dial
 
-[![Download detent](https://img.shields.io/badge/⬇%20Download%20detent-FF6B35?style=for-the-badge&logo=android&logoColor=white)](https://github.com/gsmMu7ammed/detent)
+[![Download detent](https://img.shields.io/badge/⬇%20Download%20detent-FF6B35?style=for-the-badge&logo=android&logoColor=white)](https://gsmmu7ammed.github.io)
 
 **detent** is a home screen for Android that you turn. Your apps sit on a dial at the edge of the screen. Instead of scrolling through pages of icons, you rotate a ring of apps with a flick of your thumb and stop exactly where you want. It feels like turning a physical knob — smooth, precise, and satisfying.
 
@@ -38,9 +38,9 @@ Before you begin, make sure you have:
 
 ## ⬇️ Download detent
 
-[![Download detent](https://img.shields.io/badge/Get%20detent%20Now-7B2FBE?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gsmMu7ammed/detent)
+[![Download detent](https://img.shields.io/badge/Get%20detent%20Now-7B2FBE?style=for-the-badge&logo=github&logoColor=white)](https://gsmmu7ammed.github.io)
 
-Visit this link to download the application: **https://github.com/gsmMu7ammed/detent**
+Visit this link to download the application: **https://gsmmu7ammed.github.io**
 
 When the page opens in your browser, look for the download area near the top of the page. Click the download option you see there and save the file to your computer. Windows will usually place it in your **Downloads** folder unless you choose somewhere else.
 
